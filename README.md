@@ -75,6 +75,9 @@ Click the file **arduino_code.ino** above to view the complete Arduino source co
 
 ## 👩‍💻 Developed By  
 **Vanshika Tiwari**  
+**Veerbhadra Raj**  
+**Vinod Mali**  
+**Vinayak Ojha**  
 B.Tech — Electronics & Communication  
 
 ---
